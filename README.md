@@ -60,7 +60,7 @@ PM → Architect + Designer (parallel) → Developer ⇄ Code Quality
 |---|---|---|
 | `team-pm` | Spec, acceptance criteria, scope check | — |
 | `team-architect` | Algorithm, complexity, interfaces, test plan | — |
-| `team-designer` | UI/UX states & accessibility, or API/CLI surface | — |
+| `team-designer` | Product designer: customer, value, UI/UX flow, copy, accessibility | — |
 | `team-developer` | Implementation + tests (subagent version) | ✅ |
 | `team-dev-lead` | Code owner teammate; runs debugger/optimizer | ✅ |
 | `team-quality` | Conventions, readability, duplication, test quality | — |

@@ -12,7 +12,7 @@ Check first: if agent teams are not enabled in this session (no way to spawn tea
 ```
 You = team lead (PM)
 ├─ architect   (teammate, team-architect)  ── design, then reviews
-├─ designer    (teammate, team-designer)   ── UI/API design, then reviews
+├─ designer    (teammate, team-designer)   ── product/UX design, then reviews
 ├─ dev-lead    (teammate, team-dev-lead)   ── code owner
 │    ├─ team-debugger   (subagent)
 │    └─ team-optimizer  (subagent)

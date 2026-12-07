@@ -11,7 +11,7 @@ You (the main session) are the orchestrator. Subagents cannot call each other, s
 |---|---|---|
 | `team-pm` | spec + acceptance criteria | no |
 | `team-architect` | algorithm, interfaces, test plan | no |
-| `team-designer` | UI/UX or API surface | no |
+| `team-designer` | product design: customer, UI/UX, flow, copy | no |
 | `team-developer` | main implementation + tests, fixes | yes |
 | `team-quality` | readability, conventions, test quality | no |
 | `team-debugger` | breaks it, fixes bugs with regression tests | yes |
